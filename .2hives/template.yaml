@@ -1,0 +1,14 @@
+slug: real-estate-agency
+name: Real estate agency
+description: "Residential or commercial agency — listings, buyer rep, seller rep, property management, marketing, compliance."
+category: services
+recommended_agents:
+  - listings
+  - buyer-representation
+  - seller-representation
+  - property-management
+  - marketing
+  - compliance
+icon: home-search
+order: 80
+jurisdiction_note: "Defaults to AU (state-licensed, RTA per state). Adjust per jurisdiction."
