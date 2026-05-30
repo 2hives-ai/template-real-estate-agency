@@ -1,6 +1,6 @@
 # Real estate agency
 
-A starter project for a residential or commercial real estate agency. Six lanes covering listings, buyer side, seller side, property management, marketing, compliance.
+A starter Hive for a residential or commercial real estate agency. Six lanes covering listings, buyer side, seller side, property management, marketing, compliance.
 
 ## What's in this template
 
